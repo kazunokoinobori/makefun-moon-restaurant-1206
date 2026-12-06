@@ -2,8 +2,10 @@
 //
 // The program writes a single-sentence review of the Moon as a
 // restaurant to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
-// The review is deadpan: a named dish praised, then the bill
-// lands in a unit no diner can pay.
+// The review is deadpan on purpose: a named dish (regolith risotto)
+// is praised without qualification, the view gets its five stars,
+// and then the bill lands in a unit no diner can ever pay —
+// Earth years. One anomaly, no explanation, reversal at the end.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
